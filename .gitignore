@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+logs/*.txt
+
+gold_churn_data.csv
+
+*.ipynb_checkpoints
+.DS_Store
