@@ -4,3 +4,4 @@ scikit-learn
 joblib
 requests
 numpy
+streamlit>=1.40.0
